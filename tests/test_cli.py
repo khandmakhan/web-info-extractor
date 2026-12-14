@@ -24,8 +24,7 @@ def test_success_prints_title_count_and_ordered_links(extract, capsys):
     extract.assert_called_once_with(URL)
     output = capsys.readouterr()
     assert output.out == (
-        "Title: Docs\nUnique links: 2\n"
-        "https://example.test/z\nhttps://example.test/a\n"
+        "Title: Docs\nUnique links: 2\nhttps://example.test/z\nhttps://example.test/a\n"
     )
     assert output.err == ""
 
